@@ -11,8 +11,8 @@ I am a **Postdoctoral Researcher** at **Stanford University** & **SLAC** (Menlo 
 
 ## ⚛️ Developed Scientific Software
 
-- [**IANN**](https://github.com/changzhiai/IANN) — an equivariant InterAtomic Neural Network potential framework ([Documentation](https://iann.readthedocs.io/en/latest/))
-- [**AdsNet**](https://github.com/changzhiai/AdsNet) — a message-passing graph neural network for adsorption
+- [**IANN**](https://github.com/changzhiai/IANN) — an equivariant InterAtomic Neural Network potential framework ([Documentation](https://iann.readthedocs.io))
+- [**AdsNet**](https://github.com/changzhiai/AdsNet) — a message-passing graph neural network for adsorption ([Documentation](https://adsnet.readthedocs.io))
 - [**PCAT**](https://github.com/changzhiai/pcat) — a Practical CATalysis toolkit
 - [**AlphaScheme**](https://github.com/SUNCAT-Center/AlphaScheme) — an alpha model for binding energy (private)
 
